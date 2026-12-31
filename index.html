@@ -68,12 +68,12 @@ details summary{cursor:pointer;font-weight:600;padding:10px 0;min-height:44px}
 </style>
 <section id="video"><div class="c">
 <h2>A sample game in 90 seconds</h2>
-<p>Ane, Jon, and Miren play a full turn, vote on a law, survive a drought, and add up their points.</p>
+<p>James, Maria, and Devery play a full turn, vote on a law, survive a drought, and add up their points.</p>
 <video controls playsinline preload="metadata" width="1920" height="1080" poster="img/cartel.jpg" src="sample-game.mp4" aria-label="Sample game of Westopia seen from above, with the hands of three players"></video>
 <details><summary>Read what happens in the video</summary>
-<p>Ane starts with 7 cards, Jon with 6, and Miren with 5, because going last is an advantage. Ane draws 2, takes out a loan, and draws 3 more. She plays a Copper Mine, which costs her 3 cards, and a Water card, which is free.</p>
-<p>A few rounds later, Miren proposes Barbed Wire, which makes each irrigated ranch worth 2 more points. Ane and Jon vote no, and Jon pays a card for another vote. Miren has 2 votes, thanks to her town, and pays a card for a third. At 3 to 3, the law passes.</p>
-<p>Ane draws the third crisis, a drought. She and Jon lose water. Miren keeps hers thanks to the Assiniboine Leader. Miren wins with 13 points to Ane’s 11 and Jon’s 3. Without her law, Miren would have scored 9 and Ane would have won.</p>
+<p>James starts with 7 cards, Maria with 6, and Devery with 5, because going last is an advantage. James draws 2, takes out a loan, and draws 3 more. He plays a Copper Mine, which costs him 3 cards, and a Water card, which is free.</p>
+<p>A few rounds later, Devery proposes Barbed Wire, which makes each irrigated ranch worth 2 more points. James and Maria vote no, and Maria pays a card for another vote. Devery has 2 votes, thanks to her town, and pays a card for a third. At 3 to 3, the law passes.</p>
+<p>James draws the third crisis, a drought. He and Maria lose water. Devery keeps hers thanks to the Assiniboine Leader. Devery wins with 13 points to James’s 11 and Maria’s 3. Without her law, Devery would have scored 9 and James would have won.</p>
 </details>
 </div></section>
 
@@ -148,14 +148,20 @@ details summary{cursor:pointer;font-weight:600;padding:10px 0;min-height:44px}
 
 <style>
 #ficha{background:var(--tinta);color:#fff}
-#ficha dl{margin:30px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px}
+.dosfichas{margin-top:30px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:start}
+#ficha figure{margin:0}
+#ficha figure img{width:100%;border-radius:12px}
+#ficha figcaption{margin-top:10px;font-size:17px}
+#ficha dl{margin:0}
 #ficha dl div{border-top:1px solid #52657a;padding:16px 0 20px}
 #ficha dt{font-weight:700;font-size:20px;color:var(--sol)}
 #ficha dd{margin:4px 0 0;max-width:52ch}
-@media(max-width:760px){#ficha dl{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.dosfichas{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="ficha"><div class="c">
 <h2>Prototype fact sheet</h2>
+<div class="dosfichas">
+<figure><img src="img/caja.webp" width="1120" height="1120" loading="lazy" alt="Westopia box, burgundy with pale lettering: a green river crosses a gold grid of land plots"><figcaption>First box design, by Iker Saitua.</figcaption></figure>
 <dl>
 <div><dt>Type of game</dt><dd>Light strategy card game with hand management, voting, and loans.</dd></div>
 <div><dt>Players and length</dt><dd>2 to 4 players. About 40 minutes, estimated from the number of turns.</dd></div>
@@ -164,6 +170,7 @@ details summary{cursor:pointer;font-weight:600;padding:10px 0;min-height:44px}
 <div><dt>Status</dt><dd>Complete print-and-play prototype with a 2-page rulebook, in English and Spanish. The art is a placeholder.</dd></div>
 <div><dt>Balance</dt><dd>3,800 simulated games between automated players that plan ahead. The player who goes last wins 47% of games with 2 players, 36% with 3, and 26% with 4; an even split would be 50%, 33%, and 25%. Playtesting with people is the next step.</dd></div>
 </dl>
+</div>
 </div></section>
 
 <style>
