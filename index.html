@@ -48,6 +48,17 @@ a{color:inherit}
 <div class="datos"><ul><li>Card game</li><li>2 to 4 players</li><li>About 40 minutes</li><li>117 cards</li></ul></div>
 
 <style>
+#goal{padding-block:clamp(40px,5vw,68px)}
+#goal .c{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px clamp(32px,6vw,88px);align-items:start}
+#goal p{font-size:clamp(20px,2vw,24px);line-height:1.45}
+@media (max-width:760px){#goal .c{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="goal"><div class="c">
+<h2>The goal</h2>
+<p>Build a business in a dry valley and finish with the most points. Land scores only if you irrigate it, and there isn’t enough water for everyone. So you win by getting the right laws passed: they decide what your ranches, farms, mines, and towns are worth. In this West, the rules matter more than the revolver.</p>
+</div></section>
+
+<style>
 #video{background:var(--mesa);color:#fff}
 #video .c{display:grid;gap:22px}
 #video video{width:100%;height:auto;aspect-ratio:16/9;display:block;background:var(--tinta);border-radius:12px}
